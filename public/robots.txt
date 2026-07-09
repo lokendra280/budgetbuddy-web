@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://budgetbuddy-6a24f.web.app/sitemap.xml
